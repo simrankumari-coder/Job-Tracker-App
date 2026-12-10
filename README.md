@@ -1,16 +1,67 @@
-# React + Vite
+# Job Tracker App
+A simple and responsive Job Tracker application built with React and JavaScript. It helps users organize and manage their job applications in one place.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Live Demo
+https://trackjobdata.netlify.app
 
-Currently, two official plugins are available:
+## 🛠️ Technologies Used
+- React.js
+- JavaScript
+- Tailwind CSS
+- Context API
+- React Hooks
+- Local Storage
+- Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
+- Add new job applications.
+- Edit existing job details.
+- Delete job applications.
+- Filter job applications.
+- Manage shared application state using Context API.
+- Save job data in localStorage.
+- Retain saved data after refreshing the browser.
+- Responsive user interface.
 
-## React Compiler
+## 📂 Project Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Follow these steps to run the project locally.
 
-## Expanding the ESLint configuration
+**1. Clone the repository**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/simrankumari-coder/Job-Tracker-App.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd Job-Tracker-App
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+Open the local URL shown in your terminal to view the application.
+
+## 💾 Data Storage
+The application uses browser localStorage to save job application data. This allows saved data to remain available after refreshing the page in the same browser.
+
+## 🎯 Purpose
+This project was developed to practice React concepts, component-based development, state management using Context API, and working with browser localStorage.
+
+## 👩‍💻 Author
+**Simran Kumari**
+- BCA Student
+- GitHub: [simrankumari-coder](https://github.com/simrankumari-coder)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/simran-kumari-25356840a/)
+
+⭐ If you find this project useful, feel free to explore the repository!
